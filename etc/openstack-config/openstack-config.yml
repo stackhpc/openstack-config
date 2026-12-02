@@ -128,5 +128,11 @@
 #     group: MAPPING_GROUP <---THIS IS OPTIONAL---
 
 ###############################################################################
+# Configuration of Python dependencies.
+
+# Upper constraints file override for stackhpc.openstack collection
+# os_upper_constraints_file: "https://releases.openstack.org/constraints/upper/2026.1"
+
+###############################################################################
 # Dummy variable to allow Ansible to accept this file.
 workaround_ansible_issue_8743: true
